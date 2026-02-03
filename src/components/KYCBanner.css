@@ -1,0 +1,19 @@
+.kyc-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--color-warning-250);
+  color: var(--color-primary-900);
+  text-decoration: none;
+  font: var(--font-caption-1-medium);
+  transition: opacity 0.2s;
+}
+
+.kyc-banner:hover {
+  opacity: 0.95;
+}
+
+.kyc-banner__text {
+  flex: 1;
+}

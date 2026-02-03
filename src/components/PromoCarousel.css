@@ -1,0 +1,56 @@
+.promo-carousel {
+  margin: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-background-grey-300);
+}
+
+.promo-carousel__track {
+  position: relative;
+  aspect-ratio: 16 / 9;
+}
+
+.promo-carousel__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.promo-carousel__slide--active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.promo-carousel__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.promo-carousel__dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+}
+
+.promo-carousel__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  border: none;
+  background: var(--color-background-grey-700);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.promo-carousel__dot:hover {
+  transform: scale(1.2);
+}
+
+.promo-carousel__dot--active {
+  background: var(--color-primary-main);
+  width: 24px;
+}
